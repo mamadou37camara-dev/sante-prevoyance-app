@@ -2,7 +2,7 @@
 
 Application Streamlit qui reproduit les travaux courants d'un actuaire en santé-prévoyance collective, sur un portefeuille **fictif** de contrats d'entreprises (santé : hospitalisation, soins courants, optique, dentaire ; prévoyance : incapacité, invalidité, décès).
 
-**Application en ligne :** _lien Streamlit Cloud à ajouter_
+**Application en ligne :** https://sante-prevoyance-camara.streamlit.app
 
 ## Fonctionnalités
 
